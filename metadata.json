@@ -1,0 +1,6 @@
+{
+  "name": "Hindsight Support Agent",
+  "description": "A customer support agent with persistent memory using Hindsight, Groq, and cascadeflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

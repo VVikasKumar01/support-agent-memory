@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mem-1782668215088-epxo",
+    "userId": "demo_user",
+    "content": "Billing issue — overcharged in January, resolved with full refund of $45.99.",
+    "createdAt": "2026-06-28T17:36:55.088Z"
+  },
+  {
+    "id": "mem-1782668215088-2ccc",
+    "userId": "demo_user",
+    "content": "2FA lockdown reset completed successfully after identity verification.",
+    "createdAt": "2026-06-28T17:36:55.088Z"
+  },
+  {
+    "id": "mem-1782668215088-ym16",
+    "userId": "demo_user",
+    "content": "Requested dark mode. Status: Scheduled on product Q3 Roadmap.",
+    "createdAt": "2026-06-28T17:36:55.088Z"
+  },
+  {
+    "id": "mem-1782668243446-h2of",
+    "userId": "demo_user",
+    "content": "User: HI I have query about my bill | Agent: [Groq Local Agent] Hello! Thank you for contacting customer support. I see you are logged in as \"demo_user\".\n\nRecalled memory context:\n\"1. Billing issue — overcharged in January, resolved with full refund of $45.99.\n2. 2FA lockdown reset completed successfully after identity verification.\n3. Requested dark mode. Status: Scheduled on product Q3 Roadmap.\"\n\nSince your Groq API Key is currently unconfigured, I'm running in offline simulator mode. Once you add a real GROQ_API_KEY in the \"Configure Production Keys\" dropdown at the top, I will run real-time queries against Groq's official Llama 3.1 8b model.\n\nIn the meantime, how can I help you today?",
+    "createdAt": "2026-06-28T17:37:23.446Z"
+  }
+]
